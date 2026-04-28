@@ -1,0 +1,16 @@
+uuid: 638a7540-0663-4a82-abb5-80577c8a0a32
+langcode: en
+status: false
+dependencies: {  }
+id: staging
+label: Staging
+description: ''
+weight: 1
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/staging
+module: {  }
+theme: {  }
+complete_list: {  }
+partial_list: {  }

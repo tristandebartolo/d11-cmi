@@ -1,0 +1,16 @@
+uuid: debf54e9-a8e5-4d74-b040-60ff56d5f0f2
+langcode: en
+status: false
+dependencies: {  }
+id: preprod
+label: Preprod
+description: ''
+weight: 2
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/preprod
+module: {  }
+theme: {  }
+complete_list: {  }
+partial_list: {  }

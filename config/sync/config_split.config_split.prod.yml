@@ -1,0 +1,16 @@
+uuid: 0cb77930-1e05-4da9-91c2-c195d6731fe1
+langcode: en
+status: false
+dependencies: {  }
+id: prod
+label: Prod
+description: ''
+weight: 3
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/prod
+module: {  }
+theme: {  }
+complete_list: {  }
+partial_list: {  }
